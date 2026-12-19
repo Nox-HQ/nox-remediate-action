@@ -93,7 +93,7 @@ runs:
       # Pinned by commit SHA, not the floating @v1 tag: IAC-013 is nox's own
       # rule, and an action that remediates supply-chain risk must not itself
       # consume a mutable ref.
-      uses: nox-hq/nox@1a0acb820295ab0fb30961eb397d9fd30087ee66 # v1.72.0
+      uses: nox-hq/nox@652c82f8b78e1e30653fdbf60db50575a8b0afa6 # v1.72.1
       with:
         path: ${{ inputs.path }}
         format: ${{ inputs.scan-format }}
